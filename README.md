@@ -1,4 +1,4 @@
-# Northstar Heating & Air: HVAC homepage
+# HVAC Plus: HVAC homepage
 
 A one-page HVAC business website built with plain HTML, CSS and JavaScript. There is no build step: open `index.html` in a browser and it works.
 
@@ -21,7 +21,7 @@ Everything below is sample content. Use your editor's Find and Replace (Ctrl+H o
 
 | Placeholder | Replace with | Where |
 |---|---|---|
-| `Northstar Heating & Air` | Real business name | index.html (many places) |
+| `HVAC Plus` | Real business name | index.html (many places) |
 | `Springfield` and `TX` | Real city and state | index.html |
 | `(123) 456-7890` | Real phone, as people read it | index.html |
 | `+11234567890` and `+1-123-456-7890` | Real phone in `tel:` links and schema | index.html |
