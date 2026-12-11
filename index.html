@@ -161,10 +161,43 @@
       </div>
 
       <aside class="call-box" aria-labelledby="callbox-title">
-        <h2 id="callbox-title">Call &amp; Schedule</h2>
-        <p>Same-day service available. Call now and a real person will book your visit.</p>
-        <a class="btn btn-primary btn-block" href="tel:+11231231234"><svg><use href="#i-phone"/></svg>Call 123-123-1234</a>
-        <ul class="checklist light">
+        <h2 id="callbox-title">Get a Free Quote</h2>
+        <p>Same-day service available. Fill out the form and we'll call you back, or call us now.</p>
+        <!--
+          QUOTE FORM: GitHub Pages can't receive form messages by itself.
+          1. Make a free account at formspree.io and create a form.
+          2. Replace YOUR_FORM_ID below with the ID Formspree gives you.
+          Messages then go to your email inbox. See README.md for details.
+        -->
+        <form class="quote-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+          <div class="field">
+            <label for="q-name">Name <span class="req" aria-hidden="true">*</span></label>
+            <input id="q-name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="q-business">Business name <span class="opt">(optional)</span></label>
+            <input id="q-business" name="business_name" type="text" autocomplete="organization">
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="q-email">Email <span class="req" aria-hidden="true">*</span></label>
+              <input id="q-email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="q-phone">Phone <span class="req" aria-hidden="true">*</span></label>
+              <input id="q-phone" name="phone" type="tel" autocomplete="tel" required>
+            </div>
+          </div>
+          <div class="field">
+            <label for="q-note">How can we help? <span class="opt">(optional)</span></label>
+            <textarea id="q-note" name="note" rows="3" placeholder="Example: AC is blowing warm air"></textarea>
+          </div>
+          <input type="hidden" name="_subject" value="New quote request from the website">
+          <button class="btn btn-primary btn-block" type="submit">Get My Free Quote</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+        <p class="call-alt">Prefer to talk? <a href="tel:+11231231234"><svg><use href="#i-phone"/></svg>Call 123-123-1234</a></p>
+        <ul class="checklist light compact">
           <li><svg><use href="#i-check"/></svg>Same-day service</li>
           <li><svg><use href="#i-check"/></svg>Upfront pricing</li>
           <li><svg><use href="#i-check"/></svg>Licensed technicians</li>
