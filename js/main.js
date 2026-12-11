@@ -36,6 +36,34 @@
     });
   });
 
+  // Quote form: until it's connected to Formspree, show a note instead of sending
+  var form = document.querySelector('.quote-form');
+  if (form) {
+    var status = form.querySelector('.form-status');
+    form.addEventListener('submit', function (e) {
+      if (form.getAttribute('action').indexOf('YOUR_FORM_ID') !== -1) {
+        e.preventDefault();
+        status.className = 'form-status error';
+        status.textContent = 'This form is not connected yet. Please call 123-123-1234.';
+        return;
+      }
+      if (!window.fetch) return; // very old browsers submit the normal way
+      e.preventDefault();
+      status.className = 'form-status';
+      status.textContent = 'Sending...';
+      fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
+        .then(function (res) {
+          if (!res.ok) throw new Error('send failed');
+          form.reset();
+          status.textContent = 'Thanks! We got your request and will call you back soon.';
+        })
+        .catch(function () {
+          status.className = 'form-status error';
+          status.textContent = 'Sorry, that did not send. Please call 123-123-1234.';
+        });
+    });
+  }
+
   // Footer year stays current
   var year = document.getElementById('year');
   if (year) year.textContent = new Date().getFullYear();

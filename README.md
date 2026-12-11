@@ -53,6 +53,18 @@ The files in `images/` are drawn placeholders. Real photos of the team and real 
 - No `aggregateRating` is in the schema on purpose. Only add one when it shows real reviews that appear on the page.
 - Test the schema at search.google.com/test/rich-results after you go live.
 
+### Connect the quote form
+
+The Get a Free Quote form in the hero needs a form service, because GitHub Pages only shows pages and can't receive messages. Until it's connected, the form shows "This form is not connected yet" instead of sending.
+
+1. Make a free account at formspree.io (the free plan covers a small number of messages a month).
+2. Click **New Form**, name it, and set the email address where quote requests should go.
+3. Formspree shows an endpoint like `https://formspree.io/f/abcdwxyz`. Copy the last part (`abcdwxyz`).
+4. In `index.html`, find `YOUR_FORM_ID` and replace it with that code.
+5. Upload or push the change, then send a test request from the live site. Formspree asks you to confirm the first one by email.
+
+Each request arrives in that inbox with the name, business name, email, phone and note.
+
 ### Services are anchor links for now
 
 Each service card and footer link jumps to a section on the same page, like `#ac-repair`. When you build real service pages later, change each `href="#ac-repair"` to the page's address, like `href="/ac-repair/"`, and add those pages to `sitemap.xml`.
