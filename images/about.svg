@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- PLACEHOLDER illustration. Swap for a real photo of a technician at work (e.g. images/about.jpg). -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f2a5c"/><stop offset="1" stop-color="#1677ff"/></linearGradient>
+    <linearGradient id="unit" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3f6fb"/><stop offset="1" stop-color="#b3c0d6"/></linearGradient>
+    <pattern id="fins" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M0 6h12" stroke="#8494b0" stroke-width="2.5"/></pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="650" cy="110" r="190" fill="#fff" opacity=".06"/>
+  <rect x="0" y="470" width="800" height="130" fill="#0b1f47" opacity=".6"/>
+  <g transform="translate(120 150)">
+    <ellipse cx="170" cy="330" rx="210" ry="20" fill="#051231" opacity=".55"/>
+    <rect x="0" y="0" width="340" height="320" rx="16" fill="url(#unit)"/>
+    <rect x="26" y="40" width="288" height="250" rx="8" fill="url(#fins)"/>
+    <circle cx="170" cy="165" r="96" fill="#d2dbea" stroke="#8494b0" stroke-width="6"/>
+    <g fill="#5d6e8d"><path d="M170 165 L170 82 Q212 112 170 165Z"/><path d="M170 165 L242 207 Q200 228 170 165Z"/><path d="M170 165 L98 207 Q108 160 170 165Z"/></g>
+    <circle cx="170" cy="165" r="14" fill="#33435f"/>
+    <rect x="300" y="210" width="70" height="60" rx="6" fill="#9fb0cc"/>
+    <circle cx="322" cy="240" r="7" fill="#2b3a55"/><circle cx="350" cy="240" r="7" fill="#2b3a55"/>
+  </g>
+  <!-- gauge set -->
+  <g transform="translate(560 300)">
+    <path d="M-150 -55 C -60 -10, -20 80, 40 120" fill="none" stroke="#2f6bff" stroke-width="10" stroke-linecap="round"/>
+    <path d="M-150 -30 C -80 40, 60 60, 120 120" fill="none" stroke="#ff5a3c" stroke-width="10" stroke-linecap="round"/>
+    <rect x="-10" y="100" width="180" height="60" rx="14" fill="#e7ecf5"/>
+    <circle cx="40" cy="80" r="52" fill="#fff" stroke="#2f6bff" stroke-width="10"/>
+    <circle cx="120" cy="80" r="52" fill="#fff" stroke="#ff5a3c" stroke-width="10"/>
+    <path d="M40 80 L68 58" stroke="#16213a" stroke-width="5" stroke-linecap="round"/>
+    <path d="M120 80 L96 52" stroke="#16213a" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="40" cy="80" r="6" fill="#16213a"/><circle cx="120" cy="80" r="6" fill="#16213a"/>
+  </g>
+</svg>

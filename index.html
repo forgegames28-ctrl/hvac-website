@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--
+    PLACEHOLDERS: business name, city, phone, email, address, website URL,
+    service areas, stats and reviews are samples. See README.md for the
+    full find-and-replace list before this site goes live.
+  -->
+  <title>AC Repair &amp; Heating Services in Springfield, TX | Northstar Heating &amp; Air</title>
+  <meta name="description" content="Northstar Heating &amp; Air offers 24/7 AC repair, heating and furnace repair, new installs and maintenance in Springfield, TX. Upfront pricing. Call (123) 456-7890.">
+  <link rel="canonical" href="https://www.example.com/">
+  <meta name="robots" content="index, follow">
+
+  <!-- Social sharing preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AC Repair &amp; Heating Services in Springfield, TX | Northstar Heating &amp; Air">
+  <meta property="og:description" content="24/7 AC repair, heating repair, installs and maintenance in Springfield, TX. Call (123) 456-7890.">
+  <meta property="og:url" content="https://www.example.com/">
+  <meta property="og:image" content="https://www.example.com/images/hero.svg">
+
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- LocalBusiness schema: tells Google and AI search who you are, where, and when you're open -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HVACBusiness",
+    "@id": "https://www.example.com/#business",
+    "name": "Northstar Heating & Air",
+    "description": "24/7 heating and air conditioning repair, installation and maintenance in Springfield, TX and nearby areas.",
+    "url": "https://www.example.com/",
+    "telephone": "+1-123-456-7890",
+    "email": "info@example.com",
+    "image": "https://www.example.com/images/hero.svg",
+    "logo": "https://www.example.com/images/favicon.svg",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "123 Main Street",
+      "addressLocality": "Springfield",
+      "addressRegion": "TX",
+      "postalCode": "00000",
+      "addressCountry": "US"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 0.0, "longitude": 0.0 },
+    "areaServed": ["Springfield", "Riverside", "Oak Park", "Lakewood", "Fairview", "Maple Grove", "Hillcrest", "Cedar Hills"],
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      "opens": "00:00",
+      "closes": "23:59"
+    }],
+    "sameAs": [
+      "https://www.facebook.com/your-page",
+      "https://www.google.com/maps?cid=YOUR_GBP_CID"
+    ],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "HVAC Services",
+      "itemListElement": [
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AC Repair", "url": "https://www.example.com/#ac-repair" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AC Installation & Replacement", "url": "https://www.example.com/#ac-installation" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Heating & Furnace Repair", "url": "https://www.example.com/#heating-repair" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Heat Pump Services", "url": "https://www.example.com/#heat-pumps" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "HVAC Maintenance Tune-Ups", "url": "https://www.example.com/#maintenance" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Air Duct Cleaning", "url": "https://www.example.com/#duct-cleaning" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Indoor Air Quality", "url": "https://www.example.com/#indoor-air-quality" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "24/7 Emergency HVAC Service", "url": "https://www.example.com/#emergency-hvac" } }
+      ]
+    }
+  }
+  </script>
+
+  <!-- FAQ schema: must match the FAQ questions and answers shown on the page word for word -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "How much does AC repair cost?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Most AC repairs fall between $150 and $650, depending on the part and the system. We diagnose the problem first and give you a written price before any work starts, so there are no surprises." } },
+      { "@type": "Question", "name": "Should I repair or replace my air conditioner?",
+        "acceptedAnswer": { "@type": "Answer", "text": "If your system is under 10 years old and the repair costs less than a third of a new unit, repair usually makes sense. Older systems with frequent breakdowns or rising energy bills are often cheaper to replace. We give you both options and an honest recommendation." } },
+      { "@type": "Question", "name": "How often should I service my HVAC system?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Twice a year: a cooling tune-up in spring and a heating tune-up in fall. Regular maintenance prevents most breakdowns, keeps your warranty valid and lowers your energy bills." } },
+      { "@type": "Question", "name": "Do you offer 24/7 emergency HVAC service?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. If your AC stops cooling in the heat or your furnace quits on a cold night, call us any time, day or night, including weekends and holidays." } },
+      { "@type": "Question", "name": "How long does a new AC or furnace installation take?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Most replacements are finished in one day. New installs that need ductwork changes can take two to three days. We confirm the timeline with you before we start." } },
+      { "@type": "Question", "name": "What areas do you serve?",
+        "acceptedAnswer": { "@type": "Answer", "text": "We serve Springfield and nearby communities including Riverside, Oak Park, Lakewood, Fairview, Maple Grove, Hillcrest and Cedar Hills." } }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+<!-- Inline icon set: each <symbol> is reused below with <use href="#i-..."> -->
+<svg width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
+  <symbol id="i-logo" viewBox="0 0 24 24"><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9M9.5 4.5 12 7l2.5-2.5M9.5 19.5 12 17l2.5 2.5"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-snow" viewBox="0 0 24 24"><path d="M12 2v20M3.3 7l17.4 10M3.3 17 20.7 7M9 4l3 3 3-3M9 20l3-3 3 3"/></symbol>
+  <symbol id="i-install" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="10" rx="2"/><path d="M7 9h10M8 19l1.5-4M16 19l-1.5-4"/></symbol>
+  <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 22c4 0 7-2.8 7-7 0-4.5-4-6.5-4-11-3 1.5-5 4.5-5 7-1-1-1.5-2-1.5-3C6 9.5 5 12 5 15c0 4.2 3 7 7 7Z"/><path d="M12 22c-1.7 0-3-1.2-3-3 0-2 2-3 2-5 1.5 1 4 2.6 4 5 0 1.8-1.3 3-3 3Z"/></symbol>
+  <symbol id="i-heatpump" viewBox="0 0 24 24"><path d="M4 9a8 8 0 0 1 14-4l2 2M20 3v4h-4M20 15a8 8 0 0 1-14 4l-2-2M4 21v-4h4"/></symbol>
+  <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9Z"/></symbol>
+  <symbol id="i-duct" viewBox="0 0 24 24"><path d="M3 6h12a3 3 0 0 1 3 3v12M3 11h8a2 2 0 0 1 2 2v8M7 6v5M15 15h3"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M3 8h11a3 3 0 1 0-3-3M3 12h15a3 3 0 1 1-3 3M3 16h8"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8Z"/></symbol>
+</svg>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="Northstar Heating &amp; Air home">
+      <span class="logo-mark"><svg><use href="#i-logo"/></svg></span>
+      <span class="logo-text">Northstar <small>Heating &amp; Air</small></span>
+    </a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="#top" class="active">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#service-areas">Service Areas</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a class="btn btn-primary btn-sm" href="tel:+11234567890"><svg><use href="#i-phone"/></svg>Call (123) 456-7890</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <h1><span class="h1-brand">Northstar Heating &amp; Air</span> AC &amp; Heating Repair in Springfield, TX</h1>
+        <p class="hero-lead">Fast, reliable heating and air conditioning service for your home. We fix it right the first time and keep you comfortable all year.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="tel:+11234567890"><svg><use href="#i-phone"/></svg>Call (123) 456-7890</a>
+          <a class="btn btn-outline" href="#services">Our Services</a>
+        </div>
+      </div>
+
+      <aside class="call-box" aria-labelledby="callbox-title">
+        <h2 id="callbox-title">Call &amp; Schedule</h2>
+        <p>Same-day service available. Call now and a real person will book your visit.</p>
+        <a class="btn btn-primary btn-block" href="tel:+11234567890"><svg><use href="#i-phone"/></svg>Call (123) 456-7890</a>
+        <ul class="checklist light">
+          <li><svg><use href="#i-check"/></svg>Same-day service</li>
+          <li><svg><use href="#i-check"/></svg>Upfront pricing</li>
+          <li><svg><use href="#i-check"/></svg>Licensed technicians</li>
+          <li><svg><use href="#i-check"/></svg>Satisfaction guaranteed</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ STAT BAR (placeholder numbers: replace with your real ones) ============ -->
+  <section class="stats" aria-label="Why homeowners choose us">
+    <div class="container stats-grid">
+      <div class="stat"><strong>4.9<svg class="star"><use href="#i-star"/></svg></strong><span>Rated by customers</span></div>
+      <div class="stat"><strong>2,500+</strong><span>Systems serviced</span></div>
+      <div class="stat"><strong>24/7</strong><span>Emergency service</span></div>
+      <div class="stat"><strong>100%</strong><span>Satisfaction guarantee</span></div>
+    </div>
+  </section>
+
+  <!-- ============ INTRO / ABOUT ============ -->
+  <section class="section" id="about">
+    <div class="container intro-grid">
+      <div>
+        <p class="eyebrow">Local HVAC experts</p>
+        <h2>Professional Heating &amp; Cooling for Your Home</h2>
+        <p>A broken AC in a Texas summer or a furnace that quits on a cold night is more than uncomfortable. Our team diagnoses the real problem fast and fixes it with quality parts, so your system runs efficiently and your energy bills stay low.</p>
+        <p>We're available 24/7 for emergencies and always give you a clear, upfront price before any work begins.</p>
+        <ul class="checklist two-col">
+          <li><svg><use href="#i-check"/></svg>Repairs on all major brands</li>
+          <li><svg><use href="#i-check"/></svg>Upfront pricing</li>
+          <li><svg><use href="#i-check"/></svg>Fast, same-day service</li>
+          <li><svg><use href="#i-check"/></svg>Licensed technicians</li>
+        </ul>
+        <a class="btn btn-primary" href="tel:+11234567890"><svg><use href="#i-phone"/></svg>Call (123) 456-7890</a>
+      </div>
+      <div class="intro-media">
+        <!-- Placeholder image: replace with a real photo of your technician at work -->
+        <img src="images/about.svg" width="800" height="600" loading="lazy" alt="HVAC technician checking an outdoor air conditioner with refrigerant gauges in Springfield, TX">
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES GRID ============ -->
+  <section class="section section-alt" id="services">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Our services</p>
+        <h2>HVAC Services We Provide</h2>
+        <p>We handle heating, cooling and air quality for homes and small businesses.</p>
+      </div>
+      <!-- Each card links to an anchor below. Later, change href="#ac-repair" to "/ac-repair/" when you build real service pages. -->
+      <div class="service-grid">
+        <a class="service-card" href="#ac-repair">
+          <span class="service-media"><svg><use href="#i-snow"/></svg></span>
+          <h3>AC Repair</h3><p>Fast fixes when your air conditioner stops cooling.</p>
+          <span class="more">Learn more <svg><use href="#i-arrow"/></svg></span>
+        </a>
+        <a class="service-card" href="#ac-installation">
+          <span class="service-media"><svg><use href="#i-install"/></svg></span>
+          <h3>AC Installation</h3><p>Energy-efficient systems sized right for your home.</p>
+          <span class="more">Learn more <svg><use href="#i-arrow"/></svg></span>
+        </a>
+        <a class="service-card" href="#heating-repair">
+          <span class="service-media warm"><svg><use href="#i-flame"/></svg></span>
+          <h3>Heating &amp; Furnace Repair</h3><p>Get your heat back on quickly and safely.</p>
+          <span class="more">Learn more <svg><use href="#i-arrow"/></svg></span>
+        </a>
+        <a class="service-card" href="#heat-pumps">
+          <span class="service-media"><svg><use href="#i-heatpump"/></svg></span>
+          <h3>Heat Pump Services</h3><p>Repair, install and service for year-round comfort.</p>
+          <span class="more">Learn more <svg><use href="#i-arrow"/></svg></span>
+        </a>
+        <a class="service-card" href="#maintenance">
+          <span class="service-media"><svg><use href="#i-wrench"/></svg></span>
+          <h3>Maintenance Tune-Ups</h3><p>Prevent breakdowns and lower your energy bills.</p>
+          <span class="more">Learn more <svg><use href="#i-arrow"/></svg></span>
+        </a>
+        <a class="service-card" href="#duct-cleaning">
+          <span class="service-media"><svg><use href="#i-duct"/></svg></span>
+          <h3>Air Duct Cleaning</h3><p>Remove dust and debris for cleaner airflow.</p>
+          <span class="more">Learn more <svg><use href="#i-arrow"/></svg></span>
+        </a>
+        <a class="service-card" href="#indoor-air-quality">
+          <span class="service-media"><svg><use href="#i-leaf"/></svg></span>
+          <h3>Indoor Air Quality</h3><p>Filters, purifiers and humidity control.</p>
+          <span class="more">Learn more <svg><use href="#i-arrow"/></svg></span>
+        </a>
+        <a class="service-card" href="#emergency-hvac">
+          <span class="service-media warm"><svg><use href="#i-bolt"/></svg></span>
+          <h3>Emergency HVAC</h3><p>24/7 help for no-heat and no-cool emergencies.</p>
+          <span class="more">Learn more <svg><use href="#i-arrow"/></svg></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICE DETAILS (anchor targets) ============ -->
+  <section class="section" id="service-details" aria-labelledby="details-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Service details</p>
+        <h2 id="details-title">What Each Service Includes</h2>
+      </div>
+      <div class="detail-grid">
+        <article class="detail" id="ac-repair">
+          <h3><svg><use href="#i-snow"/></svg>AC Repair</h3>
+          <p>Warm air, strange noises, short cycling or water leaks are signs your AC needs attention. We find the cause and fix it the same day whenever possible.</p>
+          <ul><li>Refrigerant leaks and recharges</li><li>Capacitors, contactors and fan motors</li><li>Frozen coils and drainage problems</li></ul>
+        </article>
+        <article class="detail" id="ac-installation">
+          <h3><svg><use href="#i-install"/></svg>AC Installation &amp; Replacement</h3>
+          <p>We measure your home and recommend a system that fits your space and budget, then install it cleanly and test it before we leave.</p>
+          <ul><li>Load calculation for correct sizing</li><li>High-efficiency SEER2 systems</li><li>Old unit removal and haul-away</li></ul>
+        </article>
+        <article class="detail" id="heating-repair">
+          <h3><svg><use href="#i-flame"/></svg>Heating &amp; Furnace Repair</h3>
+          <p>No heat, uneven rooms or a furnace that keeps shutting off? We repair gas and electric furnaces and check every safety control.</p>
+          <ul><li>Igniters, flame sensors and blowers</li><li>Thermostat and wiring problems</li><li>Carbon monoxide safety check</li></ul>
+        </article>
+        <article class="detail" id="heat-pumps">
+          <h3><svg><use href="#i-heatpump"/></svg>Heat Pump Services</h3>
+          <p>A heat pump heats and cools with one efficient system. We repair, maintain and install heat pumps of every major brand.</p>
+          <ul><li>Reversing valve and defrost repairs</li><li>Ductless mini-split systems</li><li>Upgrades from older AC and furnace setups</li></ul>
+        </article>
+        <article class="detail" id="maintenance">
+          <h3><svg><use href="#i-wrench"/></svg>Maintenance Tune-Ups</h3>
+          <p>A tune-up each spring and fall catches small problems before they turn into breakdowns and keeps your manufacturer warranty valid.</p>
+          <ul><li>Full system inspection and cleaning</li><li>Electrical and refrigerant checks</li><li>Priority booking for plan members</li></ul>
+        </article>
+        <article class="detail" id="duct-cleaning">
+          <h3><svg><use href="#i-duct"/></svg>Air Duct Cleaning</h3>
+          <p>Dust, pet hair and debris build up in your ducts over time. Cleaning them improves airflow and helps your system work less.</p>
+          <ul><li>Supply and return duct cleaning</li><li>Leak sealing to stop lost air</li><li>Before and after photos</li></ul>
+        </article>
+        <article class="detail" id="indoor-air-quality">
+          <h3><svg><use href="#i-leaf"/></svg>Indoor Air Quality</h3>
+          <p>Breathe easier with cleaner, healthier air. We help with allergies, dust, odors and humidity that's too high or too low.</p>
+          <ul><li>High-efficiency filters and air purifiers</li><li>Whole-home humidifiers and dehumidifiers</li><li>UV lights for coils and ducts</li></ul>
+        </article>
+        <article class="detail" id="emergency-hvac">
+          <h3><svg><use href="#i-bolt"/></svg>24/7 Emergency HVAC</h3>
+          <p>HVAC problems don't wait for business hours, and neither do we. Call any time, day or night, including weekends and holidays.</p>
+          <ul><li>No-cool and no-heat emergencies</li><li>Burning smells or electrical issues</li><li>A live person answers every call</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROCESS ============ -->
+  <section class="section section-alt" id="process">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Our process</p>
+        <h2>How Our HVAC Service Works</h2>
+      </div>
+      <ol class="process-grid">
+        <li class="step"><span class="step-num">01</span><h3>Call or Book</h3><p>Tell us what's going on and pick a time that works for you.</p></li>
+        <li class="step"><span class="step-num">02</span><h3>Diagnose</h3><p>Our technician inspects your system and finds the real cause.</p></li>
+        <li class="step"><span class="step-num">03</span><h3>Repair or Install</h3><p>You approve an upfront price, then we do the work right.</p></li>
+        <li class="step"><span class="step-num">04</span><h3>Test &amp; Confirm</h3><p>We test everything and make sure your home is comfortable.</p></li>
+      </ol>
+      <div class="center"><a class="btn btn-primary" href="tel:+11234567890"><svg><use href="#i-phone"/></svg>Call (123) 456-7890</a></div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICE AREAS + REVIEWS ============ -->
+  <section class="section" id="service-areas">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Service areas</p>
+        <h2>Heating &amp; Air Service Across Springfield, TX</h2>
+        <p>We proudly serve homes and businesses throughout Springfield and nearby communities.</p>
+      </div>
+      <!-- Later, each area can link to its own location page, e.g. href="/riverside-hvac/" -->
+      <ul class="area-list">
+        <li><svg><use href="#i-pin"/></svg>Springfield</li>
+        <li><svg><use href="#i-pin"/></svg>Riverside</li>
+        <li><svg><use href="#i-pin"/></svg>Oak Park</li>
+        <li><svg><use href="#i-pin"/></svg>Lakewood</li>
+        <li><svg><use href="#i-pin"/></svg>Fairview</li>
+        <li><svg><use href="#i-pin"/></svg>Maple Grove</li>
+        <li><svg><use href="#i-pin"/></svg>Hillcrest</li>
+        <li><svg><use href="#i-pin"/></svg>Cedar Hills</li>
+      </ul>
+
+      <!-- SAMPLE REVIEWS: replace with real Google reviews (with the customer's OK) before launch -->
+      <div class="review-grid">
+        <figure class="review">
+          <div class="stars" aria-label="5 out of 5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+          <blockquote>Our AC quit on a 100-degree afternoon. They came out the same day, found a bad capacitor and had us cooling again in an hour.</blockquote>
+          <figcaption>Sample Customer A.</figcaption>
+        </figure>
+        <figure class="review">
+          <div class="stars" aria-label="5 out of 5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+          <blockquote>Honest and fair. They told us a repair was enough when another company tried to sell us a whole new system.</blockquote>
+          <figcaption>Sample Customer B.</figcaption>
+        </figure>
+        <figure class="review">
+          <div class="stars" aria-label="5 out of 5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+          <blockquote>Showed up on time, explained everything and left the house clean. Our new heat pump runs quiet and our bill went down.</blockquote>
+          <figcaption>Sample Customer C.</figcaption>
+        </figure>
+      </div>
+      <p class="sample-note">Sample reviews shown for layout. Replace them with real customer reviews before launch.</p>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="section section-alt" id="faq">
+    <div class="container narrow">
+      <div class="section-head">
+        <p class="eyebrow">FAQs</p>
+        <h2>Heating &amp; Air Conditioning FAQs</h2>
+      </div>
+      <!-- Keep these questions and answers identical to the FAQPage schema in the <head> -->
+      <div class="faq">
+        <div class="faq-item">
+          <h3><button class="faq-q" aria-expanded="false" aria-controls="faq-1">How much does AC repair cost?<span class="faq-icon" aria-hidden="true"></span></button></h3>
+          <div class="faq-a" id="faq-1" hidden><p>Most AC repairs fall between $150 and $650, depending on the part and the system. We diagnose the problem first and give you a written price before any work starts, so there are no surprises.</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" aria-expanded="false" aria-controls="faq-2">Should I repair or replace my air conditioner?<span class="faq-icon" aria-hidden="true"></span></button></h3>
+          <div class="faq-a" id="faq-2" hidden><p>If your system is under 10 years old and the repair costs less than a third of a new unit, repair usually makes sense. Older systems with frequent breakdowns or rising energy bills are often cheaper to replace. We give you both options and an honest recommendation.</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" aria-expanded="false" aria-controls="faq-3">How often should I service my HVAC system?<span class="faq-icon" aria-hidden="true"></span></button></h3>
+          <div class="faq-a" id="faq-3" hidden><p>Twice a year: a cooling tune-up in spring and a heating tune-up in fall. Regular maintenance prevents most breakdowns, keeps your warranty valid and lowers your energy bills.</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" aria-expanded="false" aria-controls="faq-4">Do you offer 24/7 emergency HVAC service?<span class="faq-icon" aria-hidden="true"></span></button></h3>
+          <div class="faq-a" id="faq-4" hidden><p>Yes. If your AC stops cooling in the heat or your furnace quits on a cold night, call us any time, day or night, including weekends and holidays.</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" aria-expanded="false" aria-controls="faq-5">How long does a new AC or furnace installation take?<span class="faq-icon" aria-hidden="true"></span></button></h3>
+          <div class="faq-a" id="faq-5" hidden><p>Most replacements are finished in one day. New installs that need ductwork changes can take two to three days. We confirm the timeline with you before we start.</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" aria-expanded="false" aria-controls="faq-6">What areas do you serve?<span class="faq-icon" aria-hidden="true"></span></button></h3>
+          <div class="faq-a" id="faq-6" hidden><p>We serve Springfield and nearby communities including Riverside, Oak Park, Lakewood, Fairview, Maple Grove, Hillcrest and Cedar Hills.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA BAND ============ -->
+  <section class="cta-band">
+    <div class="container">
+      <h2>AC Out or No Heat? We're Ready to Help.</h2>
+      <p>Call now for fast, reliable heating and cooling service, 24 hours a day.</p>
+      <a class="btn btn-primary" href="tel:+11234567890"><svg><use href="#i-phone"/></svg>Call (123) 456-7890</a>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer" id="contact">
+  <div class="container footer-grid">
+    <div>
+      <a class="logo" href="#top"><span class="logo-mark"><svg><use href="#i-logo"/></svg></span><span class="logo-text">Northstar <small>Heating &amp; Air</small></span></a>
+      <p>Fast, reliable and professional heating and air conditioning service you can count on in Springfield, TX.</p>
+      <div class="social">
+        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v7h4v-7h3l1-4h-4V8Z"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.5"/></svg></a>
+        <a href="#" aria-label="Google Business Profile"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.6M20 12h-8"/></svg></a>
+      </div>
+    </div>
+    <nav aria-label="Quick links">
+      <h2>Quick Links</h2>
+      <ul>
+        <li><a href="#top">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#service-areas">Service Areas</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#faq">FAQs</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Our services">
+      <h2>Our Services</h2>
+      <ul>
+        <li><a href="#ac-repair">AC Repair</a></li>
+        <li><a href="#ac-installation">AC Installation</a></li>
+        <li><a href="#heating-repair">Heating &amp; Furnace Repair</a></li>
+        <li><a href="#heat-pumps">Heat Pump Services</a></li>
+        <li><a href="#maintenance">Maintenance Tune-Ups</a></li>
+        <li><a href="#duct-cleaning">Air Duct Cleaning</a></li>
+        <li><a href="#indoor-air-quality">Indoor Air Quality</a></li>
+        <li><a href="#emergency-hvac">Emergency HVAC</a></li>
+      </ul>
+    </nav>
+    <div>
+      <h2>Contact Us</h2>
+      <!-- NAP (name, address, phone): keep this exactly the same as your Google Business Profile -->
+      <address>
+        <strong>Northstar Heating &amp; Air</strong>
+        <a href="tel:+11234567890"><svg><use href="#i-phone"/></svg>(123) 456-7890</a>
+        <a href="mailto:info@example.com"><svg><use href="#i-mail"/></svg>info@example.com</a>
+        <span><svg><use href="#i-pin"/></svg>123 Main Street, Springfield, TX 00000</span>
+        <span><svg><use href="#i-clock"/></svg>Open 24/7, including holidays</span>
+      </address>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>&copy; <span id="year">2026</span> Northstar Heating &amp; Air. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- Mobile-only sticky call bar -->
+<a class="mobile-call" href="tel:+11234567890"><svg><use href="#i-phone"/></svg>Call Now: (123) 456-7890</a>
+
+<script src="js/main.js"></script>
+</body>
+</html>
