@@ -1,4 +1,4 @@
-/* HVAC Plus - small helpers: mobile menu, FAQ accordion, footer year */
+/* Hvac plus plus plus - small helpers: mobile menu, FAQ accordion, footer year */
 (function () {
   // Mobile menu: open and close the nav on small screens
   var toggle = document.querySelector('.menu-toggle');
